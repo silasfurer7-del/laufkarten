@@ -1,0 +1,3 @@
+karte0: 23.2 km, ↑580 Hm, doppelt 0 m, Pfad/Weg 43 %, Dorf 16 %, Hauptstrasse 114 m
+karte1: 23.4 km, ↑584 Hm, doppelt 5 m, Pfad/Weg 53 %, Dorf 11 %, Hauptstrasse 290 m
+karte2: 22.6 km, ↑631 Hm, doppelt 5 m, Pfad/Weg 41 %, Dorf 14 %, Hauptstrasse 4 m
