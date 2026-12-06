@@ -119,6 +119,7 @@ def main():
     shutil.copytree(os.path.join(WEB, 'vendor'), os.path.join(out, 'vendor'))
     shutil.copytree(os.path.join(WEB, 'kasse'), os.path.join(out, 'kasse'))  # Marktkasse, eigene kleine Seite unter /kasse/
     shutil.copytree(os.path.join(WEB, 'kasse2'), os.path.join(out, 'kasse2'))  # Marktkasse Tag 2 (andere Preise, eigene Zählung)
+    shutil.copytree(os.path.join(WEB, 'kasse-appenzell'), os.path.join(out, 'kasse-appenzell'))  # Appenzeller Weihnachtsmarkt, eigene Preise und Zählung
     for n in (180, 192, 512):
         shutil.copy(os.path.join(WEB, f'icon-{n}.png'), out)
     json.dump({'name': titel, 'short_name': 'Sport', 'start_url': '.', 'display': 'standalone', 'background_color': '#EDE7DA',
