@@ -1,0 +1,62 @@
+{
+ "datum": "2026-12-19",
+ "einheit": "Sa: Lockerer Lauf 8 km + Push, 12:00",
+ "vorgabe": "6:10–6:30/km, Puls unter 154, danach Push",
+ "varianten": [
+  {
+   "profil": "normal",
+   "label": "Normal",
+   "datei": "/home/runner/work/laufkarten/laufkarten/heute/heute_normal.png",
+   "gpx": "/home/runner/work/laufkarten/laufkarten/heute/heute_normal.gpx",
+   "km": 8.3,
+   "hm": 200,
+   "doppelt": 42,
+   "pfad_prozent": 45,
+   "text": "8.3 km, ↑200 Hm, doppelt 42 m, Pfad/Weg 45 %, Dorf 23 %, Hauptstrasse 0 m"
+  },
+  {
+   "profil": "strasse",
+   "label": "Nur Strasse",
+   "datei": "/home/runner/work/laufkarten/laufkarten/heute/heute_strasse.png",
+   "gpx": "/home/runner/work/laufkarten/laufkarten/heute/heute_strasse.gpx",
+   "km": 7.5,
+   "hm": 189,
+   "doppelt": 66,
+   "pfad_prozent": 19,
+   "text": "7.5 km, ↑189 Hm, doppelt 66 m, Pfad/Weg 19 %, Dorf 43 %, Hauptstrasse 0 m"
+  },
+  {
+   "profil": "huegel",
+   "label": "Höhenmeter",
+   "datei": "/home/runner/work/laufkarten/laufkarten/heute/heute_huegel.png",
+   "gpx": "/home/runner/work/laufkarten/laufkarten/heute/heute_huegel.gpx",
+   "km": 8.1,
+   "hm": 351,
+   "doppelt": 11,
+   "pfad_prozent": 23,
+   "text": "8.1 km, ↑351 Hm, doppelt 11 m, Pfad/Weg 23 %, Dorf 12 %, Hauptstrasse 0 m"
+  },
+  {
+   "profil": "flach",
+   "label": "Flach",
+   "datei": "/home/runner/work/laufkarten/laufkarten/heute/heute_flach.png",
+   "gpx": "/home/runner/work/laufkarten/laufkarten/heute/heute_flach.gpx",
+   "km": 7.0,
+   "hm": 170,
+   "doppelt": 0,
+   "pfad_prozent": 42,
+   "text": "7.0 km, ↑170 Hm, doppelt 0 m, Pfad/Weg 42 %, Dorf 22 %, Hauptstrasse 0 m"
+  },
+  {
+   "profil": "natur",
+   "label": "Natur",
+   "datei": "/home/runner/work/laufkarten/laufkarten/heute/heute_natur.png",
+   "gpx": "/home/runner/work/laufkarten/laufkarten/heute/heute_natur.gpx",
+   "km": 7.8,
+   "hm": 247,
+   "doppelt": 0,
+   "pfad_prozent": 76,
+   "text": "7.8 km, ↑247 Hm, doppelt 0 m, Pfad/Weg 76 %, Dorf 5 %, Hauptstrasse 0 m"
+  }
+ ]
+}
